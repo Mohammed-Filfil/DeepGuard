@@ -1,0 +1,6 @@
+{
+  "name": "DeepGuard",
+  "description": "Deepfake and synthetic media detection platform for university research, providing multi-modal analysis architecture for images, video, audio, and text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
